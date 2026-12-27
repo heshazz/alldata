@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<groceryCatalog store="Food City">
+  <item name="Rice (සහල්)" defaultUnit="1000" />
+  <item name="Sugar (සීනි)" defaultUnit="1000" />
+  <item name="Dhal / Parippu (පරිප්පු)" defaultUnit="500" />
+  <item name="Flour / Piti (පිටි)" defaultUnit="1000" />
+  <item name="Coconut Oil (පොල් තෙල්)" defaultUnit="unit" />
+  <item name="Biscuit (බිස්කට්)" defaultUnit="unit" />
+  <item name="Tea Leaves (තේ කොළ)" defaultUnit="500" />
+  <item name="Milk Powder (කිරි පිටි)" defaultUnit="500" />
+  <item name="Potatoes (අල)" defaultUnit="1000" />
+  <item name="Onions (ලූනු)" defaultUnit="1000" />
+  <item name="Chicken (කුකුළු මස්)" defaultUnit="1000" />
+  <item name="Eggs (බිත්තර)" defaultUnit="unit" />
+  <item name="Soap (සබන්)" defaultUnit="unit" />
+  <item name="Toothpaste (දන්තාලේප)" defaultUnit="unit" />
+</groceryCatalog>
